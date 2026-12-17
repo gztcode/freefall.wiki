@@ -59,7 +59,7 @@ make ci                       # 本地跑完整门禁：lint、schema、python�
 ## 文档站
 
 ```bash
-npm install --no-save --no-package-lock markdown-it@14.1.0
+npm ci --prefix docs/zh-site
 node docs/zh-site/build.mjs          # 生成 _site/index.html
 ```
 

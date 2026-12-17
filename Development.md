@@ -63,7 +63,7 @@ npm ci --prefix docs/zh-site
 node docs/zh-site/build.mjs          # 生成 _site/index.html
 ```
 
-它把 `README.zh-CN.md` 渲染成带样式的单页，图片指向 raw 地址、文件链接指向 GitHub，所以站点不需要仓库副本。`FREEFALL_SITE_OUT` 可以改输出目录。
+它把 `README.zh-CN.md` 渲染成带样式的单页，把 `assets/` 复制到站点里，文件链接指向 GitHub，所以页面不依赖 raw 域名，也不需要仓库副本。`FREEFALL_SITE_OUT` 可以改输出目录。
 
 ## 贡献
 
